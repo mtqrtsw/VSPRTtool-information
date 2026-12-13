@@ -3,7 +3,7 @@
 Repository lưu trữ thông tin về `VinSupportTool` trên VOS 4.0 (hệ điều hành tùy biến Android của VinSmart).
 
 >[!CAUTION]
->  **Tuyên bố miễn trừ:** Repository này không liên kết với VinSmart/VinGroup. Nội dung chỉ nhằm mục đích nghiên cứu, thực hiện một cách cẩn trọng. tôi không chịu trách nhiệm cho việc thiết bị bị brick và/hoặc hỏng hóc trong khi thực hiện
+>  **Tuyên bố miễn trừ:** Repository này không liên kết với VinSmart/VinGroup. Nội dung chỉ nhằm mục đích nghiên cứu, thực hiện một cách cẩn trọng. Tôi không chịu trách nhiệm cho việc thiết bị bị brick và/hoặc hỏng hóc trong khi thực hiện
 
 ## Tổng quan
 
@@ -19,6 +19,8 @@ Trong VOS 4.0 có một ứng dụng ẩn tên `VinSupportTool`, dùng cho nhân
 `VinSupportTool` có một số tùy chọn debug mở, và một số tùy chọn bị khóa yêu cầu nhập mã OTP dùng một lần. Chưa xác định được liệu các tùy chọn này có gửi yêu cầu nào đến máy chủ VinSmart hay không.
 
 Hình ảnh chi tiết có thể tìm thấy tại [đây](./img)
+
+Về công cụ tạo mã, hãy tìm ở mục [releases](../../releases)
 
 ## Khái quát về cơ chế OTP
 
