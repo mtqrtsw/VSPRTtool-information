@@ -18,6 +18,8 @@ Trong VOS 4.0 có một ứng dụng ẩn tên `VinSupportTool`, dùng cho nhân
 
 `VinSupportTool` có một số tùy chọn debug mở, và một số tùy chọn bị khóa yêu cầu nhập mã OTP dùng một lần. Chưa xác định được liệu các tùy chọn này có gửi yêu cầu nào đến máy chủ VinSmart hay không.
 
+Hình ảnh chi tiết có thể tìm thấy tại [đây](./img)
+
 ## Khái quát về cơ chế OTP
 
 Mã OTP dùng để mở khóa các tùy chọn trên được tạo dựa trên thời gian hệ thống (theo giờ GMT), làm tròn theo khối 5 phút, sau đó được băm bằng MD5 và so khớp với giá trị người dùng nhập vào.
